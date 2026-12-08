@@ -726,7 +726,7 @@ wheels = [
 
 [[package]]
 name = "kfp-server-api"
-version = "2.18.2"
+version = "2.18.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
@@ -734,7 +734,7 @@ dependencies = [
     { name = "six" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/11/cf/1fc7b2e3ffe39517fe6c778ce88fd75f29bfb9d840443be155fdab13ce9a/kfp_server_api-2.18.2.tar.gz", hash = "sha256:07a1a971a1fe668d6b83c3a4e536bc7754d6dc041392d40bb444406170599374", size = 70728, upload-time = "2026-11-23T10:51:56.189Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/25/2d/2d021fa1e2a5cb25f130333687e7b588048a8ace9d75a69ece774f1fe25d/kfp_server_api-2.18.3.tar.gz", hash = "sha256:07a94f54ec04e839c559081fe688fdb64538614239978dc132d6caf43d3c6fee", size = 70774, upload-time = "2026-12-02T21:50:11.506Z" }
 
 [[package]]
 name = "kubernetes"
