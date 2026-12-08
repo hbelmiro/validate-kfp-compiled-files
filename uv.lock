@@ -719,14 +719,14 @@ wheels = [
 
 [[package]]
 name = "kfp-pipeline-spec"
-version = "2.18.2"
+version = "2.18.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "protobuf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b4/c7/1fb0e66072e4d579b87b11f433cc0c493793260fbe8118f7818250d31272/kfp_pipeline_spec-2.18.2.tar.gz", hash = "sha256:ed42205ae0aa81135e2f3d285365f82a2d29e0d7465988934e18a62e92a63c9c", size = 10950, upload-time = "2026-11-23T10:51:13.972Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6d/f9/0ca21035b73ae077ade6145ed0d109ff5be4652ebdce2a517c04613405a4/kfp_pipeline_spec-2.18.3.tar.gz", hash = "sha256:c839073dddcdd9629f6349c54c78186a8843d4e86c8bb61fca1eda67b0247e16", size = 10963, upload-time = "2026-12-02T21:49:29.861Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1d/72/270dd49b6eeca61b287a00d9f1d174641068651a895cb8c63b0fe5493907/kfp_pipeline_spec-2.18.2-py3-none-any.whl", hash = "sha256:e61a77c954e6508120f27b1ba827a2c13862c61cdaa6166209aa167d0e695529", size = 10040, upload-time = "2026-11-23T10:51:12.752Z" },
+    { url = "https://files.pythonhosted.org/packages/d9/e3/0843515fe579dc0b1789315841e84db4c67ce58fae809eeb0584e4c1a635/kfp_pipeline_spec-2.18.3-py3-none-any.whl", hash = "sha256:f42fe833c4d8c6d949242915e1053f7733e3dfc868f21cd1711dad661f9cbf80", size = 10041, upload-time = "2026-12-02T21:49:29.009Z" },
 ]
 
 [[package]]
