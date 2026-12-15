@@ -690,7 +690,7 @@ requires-dist = [{ name = "kfp" }]
 
 [[package]]
 name = "kfp"
-version = "2.18.1"
+version = "2.18.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
@@ -712,9 +712,9 @@ dependencies = [
     { name = "tabulate" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/38/9c/5e353c45c3b6f41550b72d02da3a42104e9edcc47c7f596175f2f73a7e0e/kfp-2.18.1.tar.gz", hash = "sha256:332129c6d10a9b0288535340178c1b3e3c82fb5f1445e29f2329c8da3ca1e902", size = 1103025, upload-time = "2026-11-18T14:21:25.875Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9e/66/e62c2bd168cbe61f32c0e3bf261527b0ff488bbf2ee5387757f17a0e246d/kfp-2.18.3.tar.gz", hash = "sha256:a65041abe7df074ebfa6f4b510a6d9641bd943d5838bd92ddfca206362d16f6b", size = 1129458, upload-time = "2026-12-02T21:51:40.207Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4e/89/570e39c372fcef49c17601ae9807e71442ab3d045f2bf04c45846f1e8880/kfp-2.18.1-py3-none-any.whl", hash = "sha256:08a6fcb3d9775b1f994c73c94902019c81aa03a8bf96c37f7f72433959628ff1", size = 1226615, upload-time = "2026-11-18T14:21:24.117Z" },
+    { url = "https://files.pythonhosted.org/packages/c2/28/cb3f211bbd94c1ae5deb5e366a5e88137c812c9fbc274df35d58af11b546/kfp-2.18.3-py3-none-any.whl", hash = "sha256:956c8b0165e8d23093702e216cadb294a7cdafed4454bcd68e88a6fb6840ae80", size = 1253114, upload-time = "2026-12-02T21:51:38.765Z" },
 ]
 
 [[package]]
