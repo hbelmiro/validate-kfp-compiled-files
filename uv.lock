@@ -565,15 +565,15 @@ wheels = [
 
 [[package]]
 name = "google-cloud-core"
-version = "2.8.0"
+version = "2.9.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core" },
     { name = "google-auth" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/55/71/d6081acadf55d4233271c39860f0d140ef61fbdb4bceb2075e9c2905d947/google_cloud_core-2.8.0.tar.gz", hash = "sha256:365f8e4518ae81c8101b8dea5fc1c32a960badedb8b511f19db2843cbbd285d2", size = 36605, upload-time = "2026-09-29T19:25:59.275Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/16/ab/c2521b9fbd43402a3416c01217123ba85ea044be7f00571a272291ad04a0/google_cloud_core-2.9.1.tar.gz", hash = "sha256:7d7765d08529ae82eb94c5f0409787c6c195d9de950bb0aadf08d3d5c4ab5f4f", size = 46927, upload-time = "2026-12-10T20:52:13.732Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/12/ed/1b09640a565e5d34d4e517463f65a67a11f9dcdeb6b6e8220f2d06aaf489/google_cloud_core-2.8.0-py3-none-any.whl", hash = "sha256:e235b0952f7ffe7b9c71a4cf96b506d9cfb557e22557c412f0df9b7068b5d007", size = 31048, upload-time = "2026-09-29T19:25:35.361Z" },
+    { url = "https://files.pythonhosted.org/packages/5b/36/07161f38ac0f12c33f18eff8dba8bbb208997bb430474f85798b4b5d29f6/google_cloud_core-2.9.1-py3-none-any.whl", hash = "sha256:a8b3202f00dcb3114b6bffe3490e234be443bb653f9fd79cd54bc29122cdf191", size = 36450, upload-time = "2026-12-10T20:52:09.334Z" },
 ]
 
 [[package]]
