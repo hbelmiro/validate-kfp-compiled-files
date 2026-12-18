@@ -8,8 +8,8 @@ inputs:
     description: 'The file with the mapping from .py to .yaml'
     required: true
   requirements-file:
-    description: 'The requirements.txt file'
-    required: true
+    description: 'Optional requirements.txt layered on top of the uv env; a kfp pin in it applies only if compatible with kfp>=2.18.3. Omit to let uv fetch kfp.'
+    required: false
   compile-args:
     description: 'Extra arguments to pass to kfp dsl compile (optional)'
     required: false
@@ -20,10 +20,21 @@ inputs:
 runs:
   using: "composite"
   steps:
-    - name: Install Python dependencies
-      shell: bash
-      run: pip install -r "${{ inputs.requirements-file }}"
+    - name: Install uv
+      uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
     - name: Verify compiled pipelines
+      # The kfp>=2.18.3 floor below is mirrored in README.md, AGENTS.md, and
+      # pyproject.toml (constraint-dependencies); bump all four together.
       shell: bash
-      run: python "${{ github.action_path }}/verify_kfp_compiled.py" --map-file "${{ inputs.pipelines-map-file }}" "--compile-args=${{ inputs.compile-args || '' }}" ${{ inputs.modified-only == 'true' && '--modified-only' || '' }}
+      env:
+        REQUIREMENTS_FILE: ${{ inputs.requirements-file }}
+        MAP_FILE: ${{ inputs.pipelines-map-file }}
+        COMPILE_ARGS: ${{ inputs.compile-args }}
+      run: >
+        uv run --no-project --with "kfp>=2.18.3"
+        ${REQUIREMENTS_FILE:+--with-requirements "$REQUIREMENTS_FILE"}
+        python "${{ github.action_path }}/verify_kfp_compiled.py"
+        --map-file "$MAP_FILE"
+        "--compile-args=$COMPILE_ARGS"
+        ${{ inputs.modified-only == 'true' && '--modified-only' || '' }}
