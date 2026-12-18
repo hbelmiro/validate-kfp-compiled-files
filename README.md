@@ -20,19 +20,24 @@ For each entry in a JSON mapping file (`.py` ➝ `.yaml`), this action:
 4. Fails the workflow if differences are found.
 
 The action is implemented in Python (no `jq` or other system dependencies).
-It uses **pip** and the runner’s **Python** to install your `requirements-file`
-and run the verifier—**you do not need uv** or any other tool in your repo.
+It installs [uv](https://docs.astral.sh/uv/) itself and runs the verifier in an
+**ephemeral uv environment** (`uv run --no-project`), so your project's own
+environment and lock file are never touched. You do not need a
+`requirements.txt` — uv fetches `kfp>=2.18.3` for you. If you pass a
+`requirements-file`, it is layered on top; a `kfp` pin in it applies only if
+compatible with `kfp>=2.18.3` (uv resolves both together, so an incompatible
+pin is a resolution error).
 
 ---
 
 ## 📦 Inputs
 
-| Name                 | Description                                                                            | Required | Type    | Default |
-|----------------------|----------------------------------------------------------------------------------------|----------|---------|---------|
-| `pipelines-map-file` | JSON mapping `.py` ➝ `.yaml`                                                           | Yes      | string  | —       |
-| `requirements-file`  | `requirements.txt` for `kfp`                                                           | Yes      | string  | —       |
-| `compile-args`       | Extra args for `kfp dsl compile`                                                       | No       | string  | `""`    |
-| `modified-only`      | Only validate entries whose `.py` or `.yaml` was modified (requires PR/commit context) | No       | boolean | `false` |
+| Name                 | Description                                                                                                                         | Required | Type    | Default |
+|----------------------|-------------------------------------------------------------------------------------------------------------------------------------|----------|---------|---------|
+| `pipelines-map-file` | JSON mapping `.py` ➝ `.yaml`                                                                                                        | Yes      | string  | —       |
+| `requirements-file`  | Optional `requirements.txt` layered on top of the ephemeral uv env; a `kfp` pin in it applies only if compatible with `kfp>=2.18.3` | No       | string  | —       |
+| `compile-args`       | Extra args for `kfp dsl compile`                                                                                                    | No       | string  | `""`    |
+| `modified-only`      | Only validate entries whose `.py` or `.yaml` was modified (requires PR/commit context)                                              | No       | boolean | `false` |
 
 ---
 
@@ -61,7 +66,6 @@ jobs:
         uses: hbelmiro/validate-kfp-compiled-files@<commit-sha>
         with:
           pipelines-map-file: './.github/pipelines-map.json'
-          requirements-file: './pipeline/requirements.txt'
           compile-args: '--some-kfp-flag value'
 ```
 
@@ -97,7 +101,6 @@ jobs:
         uses: hbelmiro/validate-kfp-compiled-files@<commit-sha>
         with:
           pipelines-map-file: './.github/pipelines-map.json'
-          requirements-file: './pipeline/requirements.txt'
           compile-args: '--some-kfp-flag value'
           modified-only: 'true'
 ```

@@ -9,7 +9,7 @@ requires-python = ">=3.11"
 members = ["tests/integration"]
 
 [tool.uv]
-constraint-dependencies = ["kfp>=2.17.0"]
+constraint-dependencies = ["kfp>=2.18.3"]
 
 [dependency-groups]
 # Lint deps are pinned to avoid new checks or behavior breaking CI (versions from uv.lock).
@@ -33,7 +33,7 @@ dev = [
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 markers = [
-  "integration: run only with -m integration; requires kfp and kfp CLI (skipped if kfp compile fails).",
+  "integration: slower tests using real kfp; select with -m integration or skip with -m 'not integration'.",
 ]
 
 [tool.coverage.run]

@@ -13,7 +13,7 @@ members = [
     "integration-env",
     "validate-kfp-compiled-files",
 ]
-constraints = [{ name = "kfp", specifier = ">=2.17.0" }]
+constraints = [{ name = "kfp", specifier = ">=2.18.3" }]
 
 [[package]]
 name = "certifi"
