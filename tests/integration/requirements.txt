@@ -338,9 +338,9 @@ google-cloud-core==2.9.1 \
     --hash=sha256:7d7765d08529ae82eb94c5f0409787c6c195d9de950bb0aadf08d3d5c4ab5f4f \
     --hash=sha256:a8b3202f00dcb3114b6bffe3490e234be443bb653f9fd79cd54bc29122cdf191
     # via google-cloud-storage
-google-cloud-storage==3.17.3 \
-    --hash=sha256:33c18ec306f75c8e7f2e82b560849dd5d33bc5732ca2158531518fdcf8465ab9 \
-    --hash=sha256:521afd82fe5e4b160fa1a884e3dad60fa3b557e9fe2068f2951e4f5b0a5e0603
+google-cloud-storage==3.18.2 \
+    --hash=sha256:18ca009b2b2d620a392651b66417d52e8111a6a14ecfdf5374f237d3463bca14 \
+    --hash=sha256:dd34504c126b0bbbd6111b2377dd61aa338a95d31347b523a644821a1b634467
     # via kfp
 google-crc32c==1.9.1 \
     --hash=sha256:0064698c7e3610f6ddbe957095891bea4b17cc74a72fa0f080c91938eb823f90 \
